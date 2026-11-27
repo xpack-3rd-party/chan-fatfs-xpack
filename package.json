@@ -1,6 +1,6 @@
 {
   "name": "@xpack-3rd-party/chan-fatfs",
-  "version": "0.13.1-6.pre",
+  "version": "0.13.1-6",
   "description": "A source code library with the Chan FAT FS",
   "main": "",
   "scripts": {
