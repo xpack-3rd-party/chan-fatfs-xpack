@@ -26,8 +26,12 @@
 
 #if defined(__clang__)
 #pragma clang diagnostic ignored "-Wc++98-compat"
-#endif
+#if (__clang_major__ >= 20)
+#pragma clang diagnostic ignored "-Wunsafe-buffer-usage-in-libc-call"
+#endif // (__clang_major__ >= 20)
+#elif defined(__GNUC__)
 #pragma GCC diagnostic ignored "-Wuseless-cast"
+#endif
 
 // ----------------------------------------------------------------------------
 
@@ -317,6 +321,7 @@ namespace os
           return -1;
         }
 
+      // #pragma clang diagnostic ignored "-Wunsafe-buffer-usage-in-libc-call"
       memset (buf, 0, sizeof(struct stat));
 
       buf->st_size = static_cast<off_t> (fno.fsize);

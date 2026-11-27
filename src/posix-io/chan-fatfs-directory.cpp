@@ -21,6 +21,9 @@
 
 #if defined(__clang__)
 #pragma clang diagnostic ignored "-Wc++98-compat"
+#if (__clang_major__ >= 20)
+#pragma clang diagnostic ignored "-Wunsafe-buffer-usage-in-libc-call"
+#endif // (__clang_major__ >= 20)
 #endif
 
 // ----------------------------------------------------------------------------
@@ -51,6 +54,7 @@ namespace os
       trace::printf ("chan_fatfs_directory_impl::%s()=@%p\n", __func__, this);
 #endif
 
+      // #pragma clang diagnostic ignored "-Wunsafe-buffer-usage-in-libc-call"
       memset (&ff_dir_, 0, sizeof(ff_dir_));
     }
 
@@ -83,6 +87,7 @@ namespace os
         }
 
       // Copy the name from the stack FILINFO to the object member.
+      // #pragma clang diagnostic ignored "-Wunsafe-buffer-usage-in-libc-call"
       strncpy (dir_entry_.d_name, fno.fname, sizeof(dir_entry_.d_name) - 1);
 #pragma GCC diagnostic push
 #if defined(__clang__)

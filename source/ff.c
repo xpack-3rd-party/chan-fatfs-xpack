@@ -59,7 +59,10 @@
 // OS_USE_MICRO_OS_PLUS
 #pragma GCC diagnostic push
 #pragma GCC diagnostic ignored "-Wunused-macros"
+#if defined(__clang__)
+#elif defined(__GNUC__)
 #pragma GCC diagnostic ignored "-Warith-conversion"
+#endif
 
 /* Character code support macros */
 #define IsUpper(c)		((c) >= 'A' && (c) <= 'Z')

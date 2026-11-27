@@ -26,8 +26,12 @@
 
 #if defined(__clang__)
 #pragma clang diagnostic ignored "-Wc++98-compat"
-#endif
+#if (__clang_major__ >= 20)
+#pragma clang diagnostic ignored "-Wunsafe-buffer-usage-in-libc-call"
+#endif // (__clang_major__ >= 20)
+#elif defined(__GNUC__)
 #pragma GCC diagnostic ignored "-Wuseless-cast"
+#endif
 
 // ----------------------------------------------------------------------------
 
@@ -57,6 +61,7 @@ namespace os
       trace::printf ("chan_fatfs_file_impl::%s()=@%p\n", __func__, this);
 #endif
 
+      // #pragma clang diagnostic ignored "-Wunsafe-buffer-usage-in-libc-call"
       memset (&ff_fil_, 0, sizeof(ff_fil_));
     }
 
