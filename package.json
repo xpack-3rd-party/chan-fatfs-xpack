@@ -1,23 +1,21 @@
 {
-  "name": "@xpacks/chan-fatfs",
-  "version": "0.13.1-5",
+  "name": "@xpack-3rd-party/chan-fatfs",
+  "version": "0.13.1-6.pre",
   "description": "A source code library with the Chan FAT FS",
   "main": "",
   "scripts": {
     "npm-install": "npm install",
-    "pack": "npm pack",
-    "version-patch": "npm version patch",
-    "version-minor": "npm version minor",
+    "npm-pack": "npm pack",
     "postversion": "git push origin --all && git push origin --tags",
     "git-log": "git log --pretty='%cd * %h %s' --date=short"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/xpacks/chan-fatfs.git"
+    "url": "https://github.com/xpack-3rd-party/chan-fatfs-xpack.git"
   },
-  "homepage": "https://github.com/xpacks/chan-fatfs",
+  "homepage": "https://github.com/xpack-3rd-party/chan-fatfs-xpack",
   "bugs": {
-    "url": "https://github.com/xpacks/chan-fatfs/issues"
+    "url": "https://github.com/xpack-3rd-party/chan-fatfs-xpack/issues"
   },
   "keywords": [
     "xpack",
@@ -55,7 +53,7 @@
     "devDependencies": {},
     "properties": {},
     "actions": {
-      "link": "xpm link"
+      "xpm-link": "xpm link"
     },
     "buildConfigurations": {}
   }

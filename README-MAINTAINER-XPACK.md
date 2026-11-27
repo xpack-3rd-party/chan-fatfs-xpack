@@ -1,5 +1,5 @@
-[![GitHub issues](https://img.shields.io/github/issues/xpacks/chan-fatfs.svg)](https://github.com/xpacks/chan-fatfs/issues/)
-[![GitHub pulls](https://img.shields.io/github/issues-pr/xpacks/chan-fatfs.svg)](https://github.com/xpacks/chan-fatfs/pulls)
+[![GitHub issues](https://img.shields.io/github/issues/xpack-3rd-party/chan-fatfs-xpack.svg)](https://github.com/xpack-3rd-party/chan-fatfs-xpack/issues/)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/xpack-3rd-party/chan-fatfs-xpack.svg)](https://github.com/xpack-3rd-party/chan-fatfs-xpack/pulls)
 
 # Maintainer info
 
@@ -7,28 +7,28 @@
 
 The project is hosted on GitHub:
 
-- <https://github.com/xpacks/chan-fatfs.git>
+- <https://github.com/xpack-3rd-party/chan-fatfs-xpack.git>
 
 To clone the stable branch (`xpack`), run the following commands in a
 terminal (on Windows use the _Git Bash_ console):
 
 ```sh
-rm -rf ~/Work/xpack-3rd-party/chan-fatfs.git && \
+rm -rf ~/Work/xpack-3rd-party/chan-fatfs-xpack.git && \
 mkdir -p ~/Work/xpack-3rd-party && \
 git clone \
-  https://github.com/xpacks/chan-fatfs.git \
-  ~/Work/xpack-3rd-party/chan-fatfs.git
+  https://github.com/xpack-3rd-party/chan-fatfs-xpack.git \
+  ~/Work/xpack-3rd-party/chan-fatfs-xpack.git
 ```
 
 For development purposes, clone the `xpack-development` branch:
 
 ```sh
-rm -rf ~/Work/xpack-3rd-party/chan-fatfs.git && \
+rm -rf ~/Work/xpack-3rd-party/chan-fatfs-xpack.git && \
 mkdir -p ~/Work/xpack-3rd-party && \
 git clone \
   --branch xpack-development \
-  https://github.com/xpacks/chan-fatfs.git \
-  ~/Work/xpack-3rd-party/chan-fatfs.git
+  https://github.com/xpack-3rd-party/chan-fatfs-xpack.git \
+  ~/Work/xpack-3rd-party/chan-fatfs-xpack.git
 ```
 
 ## Prerequisites
@@ -44,7 +44,7 @@ There are no fixed releases, the project aims to follow the upstream releases.
 
 ### Check Git
 
-In the `xpacks/chan-fatfs` Git repo:
+In the `xpack-3rd-party/chan-fatfs-xpack` Git repo:
 
 - switch to the `xpack-development` branch
 - if needed, merge the `xpack` branch
@@ -59,15 +59,15 @@ Determine the upstream version (like `0.13.1`)
 
 Update the`package.json` file; add an extra digit in the
 pre-release field, and initially also add `.pre`,
-for example `0.13.1-5.pre.1`.
+for example `0.13.1-6.pre.1`.
 
 ### Fix possible open issues
 
 Check GitHub issues and pull requests:
 
-- <https://github.com/xpacks/chan-fatfs/issues/>
+- <https://github.com/xpack-3rd-party/chan-fatfs-xpack/issues/>
 
-and fix them; assign them to a milestone (like `0.13.1-5`).
+and fix them; assign them to a milestone (like `0.13.1-6`).
 
 ### Update `README-MAINTAINER-XPACK.md`
 
@@ -78,8 +78,8 @@ related to the new version.
 
 - open the `CHANGELOG-XPACK.md` file
 - check if all previous fixed issues are in
-- add a new entry like _* v0.13.1-5_
-- commit with a message like _prepare v0.13.1-5_
+- add a new entry like _\* v0.13.1-6_
+- commit with a message like _prepare v0.13.1-6_
 
 ### Push changes
 
@@ -93,7 +93,7 @@ related to the new version.
   only `package.json`, `README.md`, `LICENSE`, `CHANGELOG-XPACK.md`,
   the `doxygen-awesome-*.js` and `doxygen-custom/*` files;
   possibly adjust `.npmignore`
-- `npm version 0.13.1-5`
+- `npm version 0.13.1-6`
 - push the `xpack-development` branch to GitHub
 - the `postversion` npm script should also update tags via `git push origin --tags`
 

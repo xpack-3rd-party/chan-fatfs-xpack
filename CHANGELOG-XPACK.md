@@ -3,12 +3,22 @@
 Releases in reverse chronological order.
 
 Please check
-[GitHub](https://github.com/xpacks/chan-fatfs/issues)
+[GitHub](https://github.com/xpack-3rd-party/chan-fatfs-xpack/issues)
 and close existing issues and pull requests.
+
+## 2026-11-27
+
+* v0.13.1-6
+* 147e73d silence the clang 20 and 21 warnings
+
+## 2026-11-21
+
+* cd7a423 cmake copyright cosmetics
 
 ## 2025-08-19
 
-* v0.13.1-5
+* b28595a 0.13.1-5
+* 64f9a0a prepare v0.13.1-5
 * 85d6c81 package.json add xpm action link
 * 21d0921 silence clang -Wswitch-default
 
@@ -46,10 +56,6 @@ and close existing issues and pull requests.
 * 5bf8b1d README update
 * 82a67cb 0.13.1-3
 * 057c7a4 prepare v0.13.1-3
-
-## 2023-07-13
-
-* v0.13.1-3
 * cfdb57a package.json: minXpm 0.16.2
 
 ## 2023-07-11

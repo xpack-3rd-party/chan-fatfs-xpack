@@ -1,5 +1,5 @@
-[![GitHub package.json version](https://img.shields.io/github/package-json/v/xpacks/chan-fatfs)](https://github.com/xpacks/chan-fatfs/blob/xpack/package.json)
-[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/xpacks/chan-fatfs)](https://github.com/xpacks/chan-fatfs/tags/)
+[![GitHub package.json version](https://img.shields.io/github/package-json/v/xpack-3rd-party/chan-fatfs-xpack)](https://github.com/xpack-3rd-party/chan-fatfs-xpack/blob/xpack/package.json)
+[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/xpack-3rd-party/chan-fatfs-xpack)](https://github.com/xpack-3rd-party/chan-fatfs-xpack/tags/)
 
 # An xpm/npm package with Chan FAT FS
 
@@ -8,7 +8,7 @@ This project provides a convenient way to integrate the
 into the xpm/npm ecosystem, by allowing to install it as a package dependency.
 
 The open-source project is hosted on GitHub as
-[xpacks/chan-fatfs](https://github.com/xpacks/chan-fatfs).
+[xpack-3rd-party/chan-fatfs-xpack](https://github.com/xpack-3rd-party/chan-fatfs-xpack).
 
 ## Maintainer info
 
@@ -61,9 +61,9 @@ This source code library can be installed as a sub-folder below `xpacks` with:
 cd my-project
 xpm init # Add a package.json if not already present
 
-xpm install github:xpacks/chan-fatfs#v0.13.1-5 --save-dev --copy
+xpm install github:xpack-3rd-party/chan-fatfs-xpack#v0.13.1-6 --save-dev --copy
 
-ls -l xpacks/@xpacks/chan-fatfs
+ls -l xpacks/@xpack-3rd-party/chan-fatfs
 ```
 
 Note: On Windows use `dir` and back-slashes.
@@ -91,8 +91,8 @@ cd my-project
 git init # Unless already a Git project
 mkdir -p xpacks
 
-git submodule add https://github.com/xpacks/chan-fatfs.git \
-  xpacks/@xpacks/chan-fatfs
+git submodule add https://github.com/xpack-3rd-party/chan-fatfs-xpack.git \
+  xpacks/@xpack-3rd-party/chan-fatfs
 ```
 
 ## Branches
@@ -119,7 +119,7 @@ The current files were extracted from the `ff13a.zip` archive.
 
 ### Status
 
-The **xpacks/chan-fatfs** source library is fully functional,
+The **xpack-3rd-party/chan-fatfs-xpack** source library is fully functional,
 but starting with mid 2023 it was marked as end-of-life and
 is not recommended for new designs.
 
@@ -169,7 +169,7 @@ into a CMake application,
 add this folder to the build:
 
 ```cmake
-add_subdirectory("xpacks/@xpacks/chan-fatfs")`
+add_subdirectory("xpacks/@xpack-3rd-party/chan-fatfs")`
 ```
 
 The result is an interface library that can be added as an application
