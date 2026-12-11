@@ -37,7 +37,8 @@ namespace os
 
     class chan_fatfs_directory_impl;
 
-    using chan_fatfs_directory = directory_implementable<chan_fatfs_directory_impl>;
+    using chan_fatfs_directory
+        = directory_implementable<chan_fatfs_directory_impl>;
 
     // ========================================================================
 
@@ -50,7 +51,6 @@ namespace os
        */
 
     public:
-
       chan_fatfs_directory_impl (/* class */ file_system& fs);
 
       /**
@@ -61,16 +61,17 @@ namespace os
       chan_fatfs_directory_impl (const chan_fatfs_directory_impl&) = delete;
       chan_fatfs_directory_impl (chan_fatfs_directory_impl&&) = delete;
       chan_fatfs_directory_impl&
-      operator= (const chan_fatfs_directory_impl&) = delete;
+      operator= (const chan_fatfs_directory_impl&)
+          = delete;
       chan_fatfs_directory_impl&
-      operator= (chan_fatfs_directory_impl&&) = delete;
+      operator= (chan_fatfs_directory_impl&&)
+          = delete;
 
       /**
        * @endcond
        */
 
-      virtual
-      ~chan_fatfs_directory_impl () override;
+      virtual ~chan_fatfs_directory_impl () override;
 
       /**
        * @}
@@ -83,7 +84,6 @@ namespace os
        */
 
     public:
-
       // Implementations.
 
       virtual /* struct */ dirent*
@@ -101,7 +101,6 @@ namespace os
 
       // ----------------------------------------------------------------------
     public:
-
       /**
        * @cond ignore
        */
@@ -114,7 +113,7 @@ namespace os
        */
     };
 
-  // ========================================================================
+    // ========================================================================
   } /* namespace posix */
 } /* namespace os */
 

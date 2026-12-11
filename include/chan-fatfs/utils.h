@@ -18,7 +18,7 @@ extern "C"
 {
 #endif
 
-#include "ff.h"   /* FatFs lower layer API */
+#include "ff.h" /* FatFs lower layer API */
 
 #include <time.h>
 
