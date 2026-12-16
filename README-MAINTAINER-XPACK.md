@@ -59,7 +59,7 @@ Determine the upstream version (like `0.13.1`)
 
 Update the`package.json` file; add an extra digit in the
 pre-release field, and initially also add `.pre`,
-for example `0.13.1-6.pre.1`.
+for example `0.13.1-7.pre.1`.
 
 ### Fix possible open issues
 
@@ -67,7 +67,7 @@ Check GitHub issues and pull requests:
 
 - <https://github.com/xpack-3rd-party/chan-fatfs-xpack/issues/>
 
-and fix them; assign them to a milestone (like `0.13.1-6`).
+and fix them; assign them to a milestone (like `0.13.1-7`).
 
 ### Update `README-MAINTAINER-XPACK.md`
 
@@ -78,8 +78,8 @@ related to the new version.
 
 - open the `CHANGELOG-XPACK.md` file
 - check if all previous fixed issues are in
-- add a new entry like _\* v0.13.1-6_
-- commit with a message like _prepare v0.13.1-6_
+- add a new entry like _\* v0.13.1-7_
+- commit with a message like _prepare v0.13.1-7_
 
 ### Push changes
 
@@ -93,7 +93,7 @@ related to the new version.
   only `package.json`, `README.md`, `LICENSE`, `CHANGELOG-XPACK.md`,
   the `doxygen-awesome-*.js` and `doxygen-custom/*` files;
   possibly adjust `.npmignore`
-- `npm version 0.13.1-6`
+- `npm version 0.13.1-7`
 - push the `xpack-development` branch to GitHub
 - the `postversion` npm script should also update tags via `git push origin --tags`
 
