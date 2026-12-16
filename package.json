@@ -2,12 +2,27 @@
   "name": "@xpack-3rd-party/chan-fatfs",
   "version": "0.13.1-6",
   "description": "A source code library with the Chan FAT FS",
+  "keywords": [
+    "xpack",
+    "c++",
+    "micro-os-plus",
+    "fat",
+    "file system",
+    "chan",
+    "posix"
+  ],
   "license": "MIT",
   "author": {
     "name": "Liviu Ionescu",
     "email": "ilg@livius.net",
     "url": "https://github.com/ilg-ul"
   },
+  "contributors": [
+    {
+      "name": "Chan",
+      "url": "http://elm-chan.org"
+    }
+  ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/xpack-3rd-party/chan-fatfs-xpack.git"
