@@ -178,7 +178,7 @@ dependency with:
 ```cmake
 target_link_libraries(your-target PRIVATE
 
-  xpacks::chan-fatfs
+  xpack-3rd-party::chan-fatfs
 )
 ```
 
