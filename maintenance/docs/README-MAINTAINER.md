@@ -57,7 +57,7 @@ Determine the upstream version (like `0.13.1`)
 
 - <http://elm-chan.org/fsw/ff/00index_e.html>
 
-Update the`package.json` file; add an extra digit in the
+Update the `package.json` file; add an extra digit in the
 pre-release field, and initially also add `.pre`,
 for example `0.13.1-7.pre.1`.
 
@@ -69,6 +69,12 @@ Check GitHub issues and pull requests:
 
 and fix them; assign them to a milestone (like `0.13.1-7`).
 
+### Regenerate `CMakeLists.txt`
+
+The top `CMakeLists.txt` is generated from `xcdl-package.jsonc`; do
+not edit it. After changing the sources, the include folders, or the
+definitions, run `xpm run xcdl-export` and commit the changes.
+
 ### Update `README-MAINTAINER.md`
 
 Update the `README-MAINTAINER.md` file to reflect the changes
@@ -79,9 +85,8 @@ related to the new version.
 - run `npm run update-changelog`, which adds to `CHANGELOG-XPACK.md`
   the commits more recent than the latest one already listed, as
   `- <hash> <subject>` items, under a `## <date>` heading
-- open the `CHANGELOG-XPACK.md` file
-- check if all previous fixed issues are in
-- add a new entry like _\* v0.13.1-7_
+- open the `CHANGELOG-XPACK.md` file, and check if all previous fixed
+  issues are in; edit the items if needed
 - commit with a message like _prepare v0.13.1-7_
 
 ### Push changes
@@ -92,13 +97,14 @@ related to the new version.
 
 - select the `xpack-development` branch
 - commit all changes
-- `npm pack` and check the content of the archive, which should list
-  only `package.json`, `README.md`, `LICENSE`, `CHANGELOG-XPACK.md`,
-  the `doxygen-awesome-*.js` and `doxygen-custom/*` files;
-  possibly adjust `.npmignore`
+- run `npm run npm-pack` and check the listed content, which should
+  include only `package.json`, `README.md`, `LICENSE.txt`,
+  `CHANGELOG-XPACK.md`, `CMakeLists.txt`, `xcdl-package.jsonc`, and the
+  `documents/`, `include/`, `source/`, and `src/` folders; if other
+  files are listed, adjust `.npmignore`
 - `npm version 0.13.1-7`
-- push the `xpack-development` branch to GitHub
-- the `postversion` npm script should also update tags via `git push origin --tags`
+- the `postversion` npm script should push the branches and the tags
+  to GitHub
 
 ### Update the repo
 
