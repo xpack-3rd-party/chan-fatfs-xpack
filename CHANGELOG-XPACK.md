@@ -8,6 +8,8 @@ and close existing issues and pull requests.
 
 ## 2026-12-17
 
+- e573590 update the maintainer notes
+- 34f53ff keep the change log in CHANGELOG-XPACK.md
 - 23bc5ed spell the name as FatFs
 - 7b019d0 top-templates.json: set the permalink name
 - 4432298 regenerate top commons

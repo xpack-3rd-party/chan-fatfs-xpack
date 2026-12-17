@@ -59,7 +59,7 @@ Determine the upstream version (like `0.13.1`)
 
 Update the `package.json` file; add an extra digit in the
 pre-release field, and initially also add `.pre`,
-for example `0.13.1-7.pre.1`.
+for example `0.13.1-7.pre`.
 
 ### Fix possible open issues
 
