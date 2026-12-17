@@ -2,12 +2,12 @@
   "minimumXpmakeRequired": "0.0.0",
   "license": "MIT",
   "copyright": "Copyright (c) 2022-2026 Liviu Ionescu",
-  "description": "Chan FAT-FS",
+  "description": "Chan FatFs",
   "cdlComponents": [
     {
       "id": "xpack-3rd-party.chan-fatfs",
-      "display": "Chan FAT-FS",
-      "description": "Chan FAT-FS",
+      "display": "Chan FatFs",
+      "description": "Chan FatFs",
       "publicIncludeFolders": [
         "include"
       ],

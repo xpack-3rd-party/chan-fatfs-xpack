@@ -70,7 +70,7 @@ endif ()
 
 # -----------------------------------------------------------------------------
 
-# Chan FAT-FS.
+# Chan FatFs.
 
 # The XCDL definitions are split into two libraries, one public and one private.
 

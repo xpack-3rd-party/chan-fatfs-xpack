@@ -1,7 +1,7 @@
 {
-  "descriptiveName": "Chan Fat-FS",
+  "descriptiveName": "Chan FatFs",
   "permalinkName": "chan-fatfs-xpack",
-  "preferredName": "Chan Fat-FS",
+  "preferredName": "Chan FatFs",
   "clangFormatPatterns": [],
   "githubActionsNodeVersions": [
     "24"

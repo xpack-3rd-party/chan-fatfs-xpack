@@ -1,4 +1,4 @@
-# Generated files — Chan Fat-FS
+# Generated files — Chan FatFs
 
 <!--
 DO NOT EDIT!

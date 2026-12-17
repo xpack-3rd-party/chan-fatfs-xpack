@@ -1,4 +1,4 @@
-# Agent Skills — Chan Fat-FS
+# Agent Skills — Chan FatFs
 
 <!--
 DO NOT EDIT!

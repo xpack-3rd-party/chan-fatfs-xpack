@@ -1,7 +1,7 @@
 {
   "name": "@xpack-3rd-party/chan-fatfs",
   "version": "0.13.1-7.pre",
-  "description": "A source code library with the Chan FAT FS",
+  "description": "A source code library with Chan FatFs",
   "keywords": [
     "xpack",
     "c++",
@@ -55,7 +55,7 @@
     "npm-link-helper": "npm link @xpack/npm-packages-helper",
     "npm-outdated": "npm outdated",
     "npm-ci": "npm ci",
-    "npm-pack": "npm pack --dry-run",
+    "npm-pack": "npm pack --dry-run --loglevel=info",
     "npm-link": "npm link",
     "git-log": "git log --pretty='%cd * %h %s' --date=short",
     "update-changelog": "node maintenance/scripts/update-changelog.mjs CHANGELOG.md",

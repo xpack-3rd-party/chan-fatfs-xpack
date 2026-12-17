@@ -1,4 +1,4 @@
-# Defaults of the Project Facts — Chan Fat-FS
+# Defaults of the Project Facts — Chan FatFs
 
 <!--
 DO NOT EDIT! Automatically generated from template file:

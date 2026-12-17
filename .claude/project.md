@@ -1,4 +1,4 @@
-# Project Rules — Chan Fat-FS
+# Project Rules — Chan FatFs
 
 This file is owned by the project; it was created from the template
 `npm-packages-helper/templates/first-time/.claude/project-liquid.md`

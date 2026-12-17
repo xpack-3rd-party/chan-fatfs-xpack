@@ -1,4 +1,4 @@
-# Rules Shared by the Review Skills — Chan Fat-FS
+# Rules Shared by the Review Skills — Chan FatFs
 
 <!--
 DO NOT EDIT! Automatically generated from template file:

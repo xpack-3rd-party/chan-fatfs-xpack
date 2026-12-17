@@ -14,7 +14,7 @@ npm-packages-helper/templates/common/CLAUDE-liquid.md.
 
 ## Project Overview
 
-This is the **Chan Fat-FS** project, part of
+This is the **Chan FatFs** project, part of
 the xPack Reproducible Build Framework; it republishes third-party
 content as an xPack.
 
