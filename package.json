@@ -1,6 +1,6 @@
 {
   "name": "@xpack-3rd-party/chan-fatfs",
-  "version": "0.13.1-7.pre",
+  "version": "0.13.1-7",
   "description": "A source code library with Chan FatFs",
   "keywords": [
     "xpack",
